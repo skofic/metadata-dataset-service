@@ -65,7 +65,7 @@ module.exports = {
             '```\n' +
             'GET ' + MOUNT + '/summary\n' +
             '```\n' +
-            'Answers `{ datasets: 33, indicators: 135, collections: 12, scopes: { std_dataset_scope_grid: 17, ' +
+            'Answers `{ datasets: 33, indicators: 139, collections: 12, scopes: { std_dataset_scope_grid: 17, ' +
             'std_dataset_scope_shape: 16 }, themes: { std_dataset_theme_climate: 3, std_dataset_theme_drought: 7, ' +
             'std_dataset_theme_remote-sensing: 13, … } }`.'
     },

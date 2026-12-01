@@ -27,7 +27,7 @@ describe('GET /summary', function () {
         expect(r.status).to.equal(200);
         expect(r.body).to.have.all.keys('datasets', 'indicators', 'collections', 'scopes', 'themes');
         expect(r.body.datasets).to.equal(33);
-        expect(r.body.indicators).to.equal(135);
+        expect(r.body.indicators).to.equal(139);
         expect(r.body.collections).to.equal(12);
         expect(r.body.scopes).to.deep.equal({ std_dataset_scope_grid: 17, std_dataset_scope_shape: 16 });
         expect(r.body.themes).to.deep.equal({
